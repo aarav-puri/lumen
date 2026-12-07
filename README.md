@@ -10,7 +10,7 @@
 
 Scan a barcode and see exactly what is inside, clearly explained: a health score out of 100, how processed it is, and whether it fits your diet and allergies.
 
-[**Open Lumen**](https://trylumen.pages.dev) · [Privacy Policy](https://trylumen.pages.dev/privacy) · [How it works](#how-it-works) · [Run it locally](#run-it-locally)
+[**Open Lumen**](https://trylumen.pages.dev) · [Privacy Policy](https://trylumen.pages.dev/privacy) · [How it works](#how-it-works)
 
 ![Next.js 15](https://img.shields.io/badge/Next.js-15-1f2a24?logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-2d5f46?logo=typescript&logoColor=white)
@@ -69,30 +69,6 @@ src/lib            Product API client, Gemini scoring and insight helpers, Supab
 supabase/          SQL for the avatars bucket and the auth email templates
 public/            Static assets: logo mark, Apple touch icons
 scripts/           Asset generators (touch icons, mascot layers)
-```
-
-## Run it locally
-
-Requires Node 20+ and a Supabase project.
-
-```bash
-npm install
-```
-
-Create `.env.local`:
-
-```bash
-NEXT_PUBLIC_SUPABASE_URL=https://<project>.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=...
-SUPABASE_SERVICE_ROLE_KEY=...          # server only: used for account deletion
-NEXT_PUBLIC_APP_URL=http://localhost:3000
-GO_UPC_API_KEY=...                     # optional: fallback product lookup
-```
-
-Run `supabase/sql/avatars-bucket.sql` in the Supabase SQL editor, enable the Google provider under Authentication if you want Google sign-in, then start the app:
-
-```bash
-npm run dev                            # http://localhost:3000
 ```
 
 ## Deploying
